@@ -1,13 +1,14 @@
-%define		fversion	%(echo %{version} |sed 's/\\.\\([^.]*\\)$/-\\1/')
+%define		rver	1.90.0
+%define		rsub	1
 %define		modulename	BH
 %undefine	_debugsource_packages
 Summary:	Boost C++ Header Files
 Name:		R-cran-%{modulename}
-Version:	1.90.0.1
+Version:	%{rver}.%{rsub}
 Release:	1
 License:	Boost v1.0
 Group:		Applications/Math
-Source0:	https://cran.r-project.org/src/contrib/%{modulename}_%{fversion}.tar.gz
+Source0:	https://cran.r-project.org/src/contrib/%{modulename}_%{rver}-%{rsub}.tar.gz
 # Source0-md5:	4b82aea7c6223ea0048c3edbe1a2caa0
 BuildRequires:	R >= 2.8.1
 Requires(post,postun):	R >= 2.8.1
